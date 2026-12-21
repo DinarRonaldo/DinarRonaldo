@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs>
+<linearGradient id="bg" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#030811"/><stop offset="1" stop-color="#0d2525"/></linearGradient>
+<linearGradient id="grass" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#28634d"/><stop offset="1" stop-color="#10372c"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#dcfff2" stop-opacity=".85"/><stop offset=".18" stop-color="#98ffda" stop-opacity=".35"/><stop offset="1" stop-color="#98ffda" stop-opacity="0"/></radialGradient>
+<radialGradient id="shade"><stop offset=".5" stop-color="#05080e" stop-opacity="0"/><stop offset="1" stop-color="#05080e" stop-opacity=".70"/></radialGradient>
+<pattern id="bands" width="122" height="250" patternUnits="userSpaceOnUse"><path d="M0 0h61v250H0z" fill="#b9eed1" opacity=".09"/></pattern>
+<pattern id="grain" width="13" height="11" patternUnits="userSpaceOnUse"><path d="M2 3h1m8 6h1m-6-4h1" stroke="#dcfff2" stroke-opacity=".16"/></pattern>
+</defs>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<path d="M0 123Q600 10 1200 123v162Q600 372 0 285Z" fill="#122629" stroke="#274740"/>
+<path d="M0 128Q600 21 1200 128" fill="none" stroke="#2d4c47" stroke-width="2"/><path d="M0 141Q600 32 1200 141" fill="none" stroke="#203f3c" stroke-width="2"/><path d="M0 154Q600 43 1200 154" fill="none" stroke="#2d4c47" stroke-width="2"/><path d="M0 167Q600 54 1200 167" fill="none" stroke="#203f3c" stroke-width="2"/><path d="M0 180Q600 65 1200 180" fill="none" stroke="#2d4c47" stroke-width="2"/><path d="M0 193Q600 76 1200 193" fill="none" stroke="#203f3c" stroke-width="2"/><path d="M0 206Q600 87 1200 206" fill="none" stroke="#2d4c47" stroke-width="2"/><path d="M0 219Q600 98 1200 219" fill="none" stroke="#203f3c" stroke-width="2"/><path d="M0 232Q600 109 1200 232" fill="none" stroke="#2d4c47" stroke-width="2"/><path d="M0 245Q600 120 1200 245" fill="none" stroke="#203f3c" stroke-width="2"/>
+<path d="M0 105Q600 1 1200 105M0 270Q600 365 1200 270" fill="none" stroke="#85c8b7" opacity=".38" stroke-width="2"/>
+<path d="M172 145H1028L1160 391H40Z" fill="#061a17" stroke="#4c7f69" stroke-width="2"/>
+<g transform="translate(600 265) skewX(-11) scale(1.0 .75) translate(-600 -265)">
+<rect x="177" y="130" width="846" height="282" rx="2" fill="url(#grass)" stroke="#77c1a0" stroke-width="5"/>
+<rect x="177" y="130" width="846" height="282" fill="url(#bands)"/><rect x="177" y="130" width="846" height="282" fill="url(#grain)"/>
+<g fill="none" stroke="#c8f2d3" stroke-width="2.6" opacity=".91"><rect x="199" y="150" width="802" height="242"/><path d="M600 150v242 M199 199h103v144H199m0-105h42v66h-42m802-105H898v144h103m0-105h-42v66h42M199 252h-13v38h13m802-38h13v38h-13 M302 248q35 23 0 46m596-46q-35 23 0 46"/><circle cx="600" cy="271" r="48"/></g>
+<g fill="#e1ffed"><circle cx="600" cy="271" r="3"/><circle cx="272" cy="271" r="2"/><circle cx="928" cy="271" r="2"/></g>
+</g>
+<g opacity=".60" fill="#b1fff1"><path d="M121 71l100 186 134 75L152 69z" opacity=".12"/><path d="M1048 70L780 372l201-52 97-251z" opacity=".12"/></g>
+<ellipse cx="126" cy="69" rx="165" ry="110" fill="url(#glow)"/><g fill="#edfff8"><circle cx="104" cy="64" r="2.7"/><circle cx="113" cy="64" r="2.7"/><circle cx="122" cy="64" r="2.7"/><circle cx="131" cy="64" r="2.7"/><circle cx="140" cy="64" r="2.7"/><circle cx="149" cy="64" r="2.7"/><circle cx="104" cy="73" r="2.7"/><circle cx="113" cy="73" r="2.7"/><circle cx="122" cy="73" r="2.7"/><circle cx="131" cy="73" r="2.7"/><circle cx="140" cy="73" r="2.7"/><circle cx="149" cy="73" r="2.7"/></g><ellipse cx="1074" cy="69" rx="165" ry="110" fill="url(#glow)"/><g fill="#edfff8"><circle cx="1052" cy="64" r="2.7"/><circle cx="1061" cy="64" r="2.7"/><circle cx="1070" cy="64" r="2.7"/><circle cx="1079" cy="64" r="2.7"/><circle cx="1088" cy="64" r="2.7"/><circle cx="1097" cy="64" r="2.7"/><circle cx="1052" cy="73" r="2.7"/><circle cx="1061" cy="73" r="2.7"/><circle cx="1070" cy="73" r="2.7"/><circle cx="1079" cy="73" r="2.7"/><circle cx="1088" cy="73" r="2.7"/><circle cx="1097" cy="73" r="2.7"/></g>
+<rect width="1200" height="420" fill="url(#shade)"/>
+</svg>
